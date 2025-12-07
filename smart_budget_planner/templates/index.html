@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Budget Planner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: radial-gradient(circle at top, #a18cd1, #fbc2eb, #8ec5fc);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        /* Floating background shapes */
+        .circle {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.18);
+            animation: float 10s infinite ease-in-out;
+            filter: blur(2px);
+        }
+        .c1 { width: 160px; height: 160px; top: 12%; left: 16%; animation-duration: 12s; }
+        .c2 { width: 210px; height: 210px; bottom: 18%; right: 12%; animation-duration: 15s; }
+        .c3 { width: 120px; height: 120px; bottom: 26%; left: 20%; animation-duration: 10s; }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-28px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .glass-card {
+            width: 470px;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            background: rgba(255,255,255,0.28);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255,255,255,0.35);
+            box-shadow: 0px 15px 45px rgba(0,0,0,0.25);
+            animation: fadeIn 1.2s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            color: #fff;
+        }
+
+        p {
+            color: #f8f8f8;
+            margin-bottom: 25px;
+            font-size: 15px;
+        }
+
+        /* Upload + Analyze Buttons Row */
+        .upload-box {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .upload-btn {
+            padding: 12px 20px;
+            background: white;
+            color: #333;
+            border-radius: 10px;
+            font-weight: 600;
+            cursor: pointer;
+            border: 2px solid #fff;
+            transition: 0.3s;
+        }
+
+        .upload-btn:hover {
+            background: rgba(255,255,255,0.85);
+        }
+
+        .analyze-btn {
+            padding: 12px 20px;
+            background: linear-gradient(135deg, #ff512f, #dd2476);
+            border: none;
+            border-radius: 10px;
+            color: white;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0px 6px 18px rgba(0,0,0,0.25);
+        }
+
+        .analyze-btn:hover {
+            transform: scale(1.05);
+        }
+
+        #fileName {
+            color: #fff;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            margin-top: 20px;
+            color: white;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Floating animated shapes -->
+    <div class="circle c1"></div>
+    <div class="circle c2"></div>
+    <div class="circle c3"></div>
+
+    <div class="glass-card">
+        <h1>Smart Budget Planner</h1>
+        <p>Select your CSV file and let AI analyze your expenses.</p>
+
+        <form action="/analyze" method="POST" enctype="multipart/form-data">
+
+            <div class="upload-box">
+                <!-- Choose File -->
+                <label for="csvInput" class="upload-btn">📂 Choose File</label>
+
+                <!-- Hidden Input -->
+                <input id="csvInput" type="file" name="csv_file" required style="display:none">
+
+                <!-- Analyze Button -->
+                <button type="submit" class="analyze-btn">🚀 Analyze</button>
+            </div>
+
+            <!-- Filename preview -->
+            <p id="fileName"></p>
+
+        </form>
+
+        
+    </div>
+
+    <script>
+        const fileInput = document.getElementById("csvInput");
+        const fileName = document.getElementById("fileName");
+
+        fileInput.addEventListener("change", () => {
+            fileName.textContent = "Selected file: " + fileInput.files[0].name;
+        });
+    </script>
+
+</body>
+</html>

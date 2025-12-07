@@ -1,0 +1,163 @@
+/* General Light Background */
+.light-bg {
+    background: linear-gradient(135deg, #eef2ff, #dbeafe);
+    min-height: 100vh;
+    margin: 0;
+    font-family: Poppins, sans-serif;
+}
+
+/* Home Page Layout */
+.home-container {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: auto;
+    padding-top: 80px;
+}
+
+.home-left {
+    width: 50%;
+}
+
+.main-title {
+    font-size: 48px;
+    color: #1e3a8a;
+}
+
+.main-subtitle {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.upload-box {
+    margin-top: 20px;
+}
+
+.analyze-btn {
+    margin-top: 20px;
+    padding: 15px 35px;
+    background-color: #6366f1;
+    color: white;
+    border-radius: 10px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+}
+
+.home-right {
+    width: 45%;
+    text-align: center;
+}
+
+.home-img {
+    width: 80%;
+}
+
+.home-img-small {
+    width: 55%;
+    margin-top: 20px;
+}
+
+/* Dashboard */
+.dashboard-bg {
+    background: #f1f5f9;
+    margin: 0;
+    padding: 30px;
+    font-family: Poppins, sans-serif;
+}
+
+.dash-title {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+.summary-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.card {
+    width: 250px;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+.icon {
+    width: 60px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 22px;
+    font-weight: 700;
+    color: #4338ca;
+}
+
+/* Charts */
+.charts-row {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.chart-box {
+    background: white;
+    padding: 20px;
+    width: 45%;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.chart-img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Table */
+.table-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.data-table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+.data-table th {
+    background: #6366f1;
+    color: white;
+    padding: 12px;
+}
+
+.data-table td {
+    padding: 10px;
+    text-align: center;
+    background: white;
+}
+
+.data-table tr:hover {
+    background: #e0e7ff;
+}
+.download-btn {
+    background: #4f46e5;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+    border: none;
+    margin-left: 50px;
+    margin-bottom: 30px;
+    cursor: pointer;
+    font-size: 16px;
+}

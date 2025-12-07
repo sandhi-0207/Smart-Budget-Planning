@@ -1,0 +1,501 @@
+Date,Description,Category,Amount
+18-02-2024,Gym Membership,Shopping,13396
+26-03-2024,Salary Credit,Shopping,21209
+23-02-2024,Hospital Visit,Food,1228
+30-01-2024,Gym Membership,Transport,15130
+25-04-2024,Bus Ticket,Entertainment,13134
+15-04-2024,Gym Membership,Transport,19664
+04-02-2024,Movie Ticket,Entertainment,9028
+01-04-2024,Petrol,Other,4911
+29-03-2024,Amazon Purchase,Other,6088
+19-01-2024,Groceries,Transport,7851
+30-04-2024,Salary Credit,Health,28935
+26-02-2024,Movie Ticket,Other,7863
+07-01-2024,Movie Ticket,Transport,3692
+02-04-2024,Bus Ticket,Income,28391
+24-04-2024,Movie Ticket,Entertainment,11475
+02-03-2024,Amazon Purchase,Health,25587
+14-01-2024,Groceries,Transport,18644
+11-01-2024,Zomato Order,Food,27244
+13-04-2024,Amazon Purchase,Shopping,25994
+12-02-2024,Zomato Order,Health,1804
+04-01-2024,Gym Membership,Income,40185
+26-02-2024,Bus Ticket,Health,6769
+27-03-2024,Groceries,Other,4831
+06-03-2024,Bus Ticket,Entertainment,14353
+31-03-2024,Amazon Purchase,Shopping,13331
+07-04-2024,Bus Ticket,Income,43249
+19-01-2024,Amazon Purchase,Food,1017
+24-04-2024,Petrol,Food,13016
+01-01-2024,Electricity Bill,Health,26932
+30-04-2024,Amazon Purchase,Utilities,8095
+29-01-2024,Bus Ticket,Income,26335
+13-04-2024,Movie Ticket,Health,6422
+27-03-2024,Petrol,Utilities,19475
+15-03-2024,Groceries,Food,13011
+29-04-2024,Gym Membership,Food,19014
+23-03-2024,Amazon Purchase,Entertainment,5089
+15-01-2024,Petrol,Health,9271
+06-04-2024,Electricity Bill,Other,15047
+02-03-2024,Gym Membership,Health,1442
+27-04-2024,Petrol,Income,19017
+22-03-2024,Petrol,Utilities,3427
+27-04-2024,Electricity Bill,Shopping,18222
+31-03-2024,Groceries,Entertainment,26497
+05-03-2024,Electricity Bill,Food,1499
+28-03-2024,Petrol,Other,21717
+06-02-2024,Movie Ticket,Entertainment,27881
+20-04-2024,Zomato Order,Transport,13828
+05-03-2024,Amazon Purchase,Health,28252
+10-04-2024,Gym Membership,Health,14008
+22-02-2024,Groceries,Transport,26895
+24-04-2024,Petrol,Other,27059
+11-04-2024,Bus Ticket,Food,20277
+30-01-2024,Zomato Order,Food,2528
+16-02-2024,Zomato Order,Shopping,18791
+11-03-2024,Salary Credit,Income,16496
+17-01-2024,Gym Membership,Utilities,10380
+01-04-2024,Amazon Purchase,Transport,22293
+21-01-2024,Petrol,Food,22606
+22-04-2024,Gym Membership,Income,49123
+15-03-2024,Bus Ticket,Shopping,4654
+09-04-2024,Electricity Bill,Utilities,19482
+31-03-2024,Electricity Bill,Health,7849
+07-01-2024,Bus Ticket,Other,20347
+30-03-2024,Hospital Visit,Other,19936
+16-02-2024,Zomato Order,Food,22811
+04-01-2024,Gym Membership,Food,8604
+30-04-2024,Hospital Visit,Entertainment,4908
+07-04-2024,Hospital Visit,Other,24098
+24-03-2024,Petrol,Income,31229
+18-02-2024,Gym Membership,Utilities,23876
+05-03-2024,Bus Ticket,Utilities,17886
+29-04-2024,Groceries,Income,46400
+26-02-2024,Electricity Bill,Shopping,3253
+04-02-2024,Groceries,Health,20294
+04-02-2024,Groceries,Health,3437
+08-03-2024,Amazon Purchase,Shopping,18355
+17-01-2024,Groceries,Income,44821
+11-01-2024,Salary Credit,Food,1793
+25-02-2024,Salary Credit,Income,20129
+25-03-2024,Petrol,Health,28294
+26-01-2024,Groceries,Other,17213
+05-01-2024,Bus Ticket,Entertainment,8927
+08-01-2024,Salary Credit,Utilities,17145
+12-04-2024,Bus Ticket,Health,19377
+13-04-2024,Zomato Order,Other,13277
+28-02-2024,Amazon Purchase,Health,18315
+23-03-2024,Groceries,Shopping,27429
+31-01-2024,Groceries,Utilities,4953
+30-03-2024,Movie Ticket,Income,49155
+29-01-2024,Bus Ticket,Utilities,8985
+12-01-2024,Groceries,Shopping,6624
+18-04-2024,Groceries,Shopping,25693
+10-04-2024,Hospital Visit,Food,29433
+24-01-2024,Electricity Bill,Shopping,25894
+13-01-2024,Gym Membership,Utilities,25001
+03-02-2024,Hospital Visit,Other,4130
+23-01-2024,Hospital Visit,Shopping,7577
+16-02-2024,Zomato Order,Entertainment,20289
+29-01-2024,Bus Ticket,Shopping,15773
+24-02-2024,Groceries,Transport,10351
+31-01-2024,Groceries,Health,1289
+20-02-2024,Petrol,Transport,3495
+18-04-2024,Petrol,Shopping,1911
+03-01-2024,Zomato Order,Utilities,208
+12-03-2024,Electricity Bill,Entertainment,7996
+26-01-2024,Zomato Order,Transport,9369
+30-04-2024,Petrol,Utilities,23374
+18-03-2024,Zomato Order,Income,39840
+15-04-2024,Bus Ticket,Health,22635
+07-04-2024,Petrol,Utilities,19047
+09-04-2024,Gym Membership,Entertainment,12131
+05-02-2024,Gym Membership,Entertainment,12972
+13-01-2024,Hospital Visit,Other,21725
+13-01-2024,Electricity Bill,Shopping,1409
+03-03-2024,Bus Ticket,Other,11212
+27-03-2024,Salary Credit,Shopping,17266
+19-03-2024,Amazon Purchase,Income,38631
+22-04-2024,Zomato Order,Food,20118
+10-01-2024,Salary Credit,Health,11457
+20-02-2024,Hospital Visit,Income,46126
+16-03-2024,Hospital Visit,Utilities,10130
+27-03-2024,Electricity Bill,Utilities,25084
+18-01-2024,Petrol,Shopping,11085
+11-01-2024,Groceries,Income,18134
+26-01-2024,Electricity Bill,Health,6224
+25-03-2024,Salary Credit,Utilities,6586
+07-02-2024,Petrol,Food,21968
+17-03-2024,Groceries,Health,3037
+03-04-2024,Salary Credit,Food,19782
+14-02-2024,Electricity Bill,Utilities,29817
+30-01-2024,Electricity Bill,Utilities,27593
+29-01-2024,Petrol,Income,49497
+28-01-2024,Hospital Visit,Health,23240
+12-04-2024,Gym Membership,Entertainment,21205
+16-02-2024,Zomato Order,Utilities,23013
+23-01-2024,Electricity Bill,Income,14259
+12-01-2024,Electricity Bill,Transport,8887
+23-02-2024,Gym Membership,Utilities,23522
+27-04-2024,Groceries,Income,17357
+10-04-2024,Bus Ticket,Income,47471
+02-01-2024,Hospital Visit,Food,13984
+06-03-2024,Movie Ticket,Health,7333
+17-01-2024,Hospital Visit,Entertainment,20571
+01-04-2024,Gym Membership,Other,4939
+01-04-2024,Salary Credit,Health,28636
+16-03-2024,Petrol,Entertainment,6161
+29-03-2024,Groceries,Utilities,13879
+30-04-2024,Bus Ticket,Other,4436
+29-03-2024,Electricity Bill,Utilities,26667
+11-01-2024,Salary Credit,Income,10632
+27-02-2024,Salary Credit,Shopping,27300
+25-01-2024,Bus Ticket,Other,18087
+14-01-2024,Amazon Purchase,Transport,20074
+02-01-2024,Gym Membership,Income,21688
+24-02-2024,Gym Membership,Health,9374
+17-03-2024,Salary Credit,Income,45278
+17-02-2024,Bus Ticket,Shopping,4616
+10-02-2024,Groceries,Transport,23577
+22-03-2024,Gym Membership,Other,5956
+07-01-2024,Salary Credit,Transport,18522
+14-03-2024,Hospital Visit,Health,18280
+16-03-2024,Movie Ticket,Health,18304
+02-03-2024,Movie Ticket,Income,13516
+09-04-2024,Electricity Bill,Transport,6232
+01-01-2024,Groceries,Income,10782
+24-02-2024,Electricity Bill,Health,21484
+28-03-2024,Amazon Purchase,Utilities,23520
+23-01-2024,Electricity Bill,Health,28310
+04-01-2024,Zomato Order,Utilities,28473
+24-04-2024,Movie Ticket,Entertainment,8751
+06-02-2024,Zomato Order,Entertainment,20757
+31-03-2024,Amazon Purchase,Other,26035
+29-02-2024,Petrol,Other,8711
+12-01-2024,Salary Credit,Other,7535
+10-02-2024,Amazon Purchase,Transport,28869
+08-01-2024,Salary Credit,Transport,10185
+14-03-2024,Salary Credit,Income,37529
+23-02-2024,Electricity Bill,Entertainment,27557
+02-02-2024,Hospital Visit,Transport,12801
+18-03-2024,Groceries,Income,11683
+27-03-2024,Salary Credit,Transport,17555
+10-02-2024,Bus Ticket,Utilities,15114
+21-04-2024,Petrol,Transport,21578
+28-03-2024,Zomato Order,Transport,786
+25-02-2024,Electricity Bill,Health,21427
+15-04-2024,Hospital Visit,Other,26148
+18-04-2024,Electricity Bill,Other,23437
+14-01-2024,Salary Credit,Income,37054
+21-04-2024,Hospital Visit,Food,20051
+08-01-2024,Petrol,Income,18336
+29-03-2024,Movie Ticket,Transport,216
+28-03-2024,Hospital Visit,Food,20807
+07-02-2024,Electricity Bill,Health,13025
+09-04-2024,Groceries,Shopping,21630
+16-01-2024,Groceries,Entertainment,2991
+28-04-2024,Amazon Purchase,Health,27818
+20-03-2024,Groceries,Utilities,14806
+28-02-2024,Hospital Visit,Entertainment,4658
+25-02-2024,Amazon Purchase,Entertainment,19259
+31-01-2024,Movie Ticket,Utilities,13824
+31-01-2024,Petrol,Utilities,3253
+21-02-2024,Groceries,Food,29928
+01-01-2024,Gym Membership,Other,17764
+01-02-2024,Bus Ticket,Utilities,29621
+15-02-2024,Petrol,Income,23530
+08-03-2024,Groceries,Other,4813
+23-04-2024,Hospital Visit,Transport,28123
+22-02-2024,Groceries,Entertainment,23157
+17-02-2024,Amazon Purchase,Other,22595
+27-04-2024,Movie Ticket,Food,13087
+13-04-2024,Amazon Purchase,Food,18282
+08-02-2024,Salary Credit,Entertainment,17816
+11-03-2024,Movie Ticket,Health,3350
+25-01-2024,Amazon Purchase,Health,29243
+08-01-2024,Petrol,Health,16958
+08-03-2024,Movie Ticket,Income,39225
+17-02-2024,Hospital Visit,Health,1101
+30-01-2024,Gym Membership,Utilities,8422
+24-02-2024,Salary Credit,Food,27884
+20-04-2024,Petrol,Shopping,4280
+04-02-2024,Hospital Visit,Income,31892
+23-03-2024,Salary Credit,Shopping,14807
+30-04-2024,Electricity Bill,Food,12575
+07-01-2024,Electricity Bill,Utilities,21237
+12-04-2024,Groceries,Other,2654
+26-04-2024,Bus Ticket,Health,7447
+18-04-2024,Movie Ticket,Entertainment,17031
+13-01-2024,Movie Ticket,Entertainment,14310
+17-01-2024,Petrol,Utilities,5076
+30-01-2024,Electricity Bill,Shopping,18396
+29-03-2024,Bus Ticket,Utilities,14241
+20-04-2024,Amazon Purchase,Entertainment,28618
+31-01-2024,Movie Ticket,Transport,16771
+23-03-2024,Bus Ticket,Food,20890
+30-04-2024,Hospital Visit,Other,6621
+02-02-2024,Movie Ticket,Transport,6371
+16-03-2024,Movie Ticket,Food,24771
+21-04-2024,Hospital Visit,Shopping,29481
+18-01-2024,Salary Credit,Other,27885
+01-04-2024,Hospital Visit,Shopping,2041
+03-04-2024,Bus Ticket,Food,15481
+23-02-2024,Salary Credit,Shopping,15963
+03-03-2024,Movie Ticket,Transport,8071
+10-04-2024,Hospital Visit,Transport,24781
+20-04-2024,Electricity Bill,Entertainment,3467
+22-03-2024,Hospital Visit,Income,43747
+05-04-2024,Amazon Purchase,Other,22172
+21-03-2024,Salary Credit,Health,7922
+09-03-2024,Gym Membership,Other,2964
+16-01-2024,Amazon Purchase,Other,8027
+01-01-2024,Petrol,Other,17081
+22-04-2024,Movie Ticket,Transport,18178
+21-04-2024,Hospital Visit,Income,13417
+14-03-2024,Electricity Bill,Food,17704
+19-04-2024,Gym Membership,Income,46354
+09-04-2024,Zomato Order,Entertainment,7284
+09-01-2024,Zomato Order,Food,10715
+29-01-2024,Groceries,Income,31371
+25-03-2024,Zomato Order,Health,12307
+23-01-2024,Hospital Visit,Health,16188
+03-04-2024,Amazon Purchase,Food,19132
+01-01-2024,Hospital Visit,Other,3885
+14-02-2024,Salary Credit,Transport,6265
+17-03-2024,Electricity Bill,Transport,13644
+15-01-2024,Bus Ticket,Health,18589
+25-01-2024,Salary Credit,Food,18628
+31-01-2024,Zomato Order,Transport,5489
+01-02-2024,Gym Membership,Entertainment,24514
+20-02-2024,Electricity Bill,Shopping,2681
+27-04-2024,Salary Credit,Income,38077
+30-03-2024,Groceries,Other,10917
+30-04-2024,Electricity Bill,Food,5390
+19-04-2024,Gym Membership,Food,5529
+14-03-2024,Salary Credit,Shopping,11416
+17-03-2024,Salary Credit,Other,26738
+03-02-2024,Bus Ticket,Food,5361
+11-03-2024,Movie Ticket,Health,10408
+16-03-2024,Hospital Visit,Income,12056
+19-01-2024,Zomato Order,Transport,4096
+29-01-2024,Zomato Order,Other,25625
+01-01-2024,Zomato Order,Income,45358
+25-01-2024,Amazon Purchase,Utilities,2601
+10-02-2024,Petrol,Utilities,518
+15-01-2024,Hospital Visit,Entertainment,10841
+31-01-2024,Hospital Visit,Health,19616
+18-02-2024,Petrol,Entertainment,6235
+30-03-2024,Hospital Visit,Health,28844
+14-01-2024,Zomato Order,Utilities,24225
+14-01-2024,Salary Credit,Entertainment,16015
+10-02-2024,Hospital Visit,Transport,11168
+02-01-2024,Electricity Bill,Income,40903
+05-04-2024,Electricity Bill,Income,13508
+21-02-2024,Salary Credit,Shopping,1273
+01-04-2024,Hospital Visit,Health,2169
+15-03-2024,Groceries,Entertainment,1535
+14-01-2024,Groceries,Health,11346
+26-04-2024,Electricity Bill,Food,4758
+12-01-2024,Salary Credit,Health,22029
+18-03-2024,Bus Ticket,Transport,18321
+14-03-2024,Zomato Order,Health,1755
+08-03-2024,Bus Ticket,Shopping,20344
+22-03-2024,Electricity Bill,Utilities,18354
+05-01-2024,Hospital Visit,Utilities,13154
+23-04-2024,Gym Membership,Other,26082
+27-02-2024,Salary Credit,Health,8622
+20-03-2024,Electricity Bill,Income,28308
+27-01-2024,Salary Credit,Transport,3938
+10-04-2024,Petrol,Health,29182
+12-04-2024,Electricity Bill,Other,2014
+16-04-2024,Gym Membership,Transport,14198
+10-03-2024,Petrol,Health,17083
+15-03-2024,Bus Ticket,Transport,7375
+18-03-2024,Movie Ticket,Health,17772
+15-04-2024,Petrol,Entertainment,28823
+23-01-2024,Gym Membership,Entertainment,27969
+15-04-2024,Electricity Bill,Entertainment,26413
+15-02-2024,Electricity Bill,Other,14103
+27-02-2024,Amazon Purchase,Other,6115
+09-04-2024,Zomato Order,Shopping,3100
+31-01-2024,Groceries,Income,26430
+13-02-2024,Bus Ticket,Utilities,18392
+28-04-2024,Zomato Order,Food,15138
+23-02-2024,Zomato Order,Transport,1802
+26-01-2024,Bus Ticket,Shopping,29957
+05-04-2024,Groceries,Income,46024
+10-01-2024,Salary Credit,Food,20987
+18-02-2024,Hospital Visit,Income,18328
+23-02-2024,Petrol,Shopping,8447
+06-04-2024,Zomato Order,Income,10660
+27-04-2024,Petrol,Utilities,7437
+20-03-2024,Salary Credit,Shopping,21530
+04-01-2024,Gym Membership,Income,46288
+04-02-2024,Movie Ticket,Food,22153
+14-04-2024,Electricity Bill,Health,24698
+04-02-2024,Movie Ticket,Utilities,694
+13-03-2024,Electricity Bill,Income,20882
+08-03-2024,Zomato Order,Utilities,9448
+28-03-2024,Bus Ticket,Transport,5527
+02-01-2024,Movie Ticket,Entertainment,25489
+07-04-2024,Electricity Bill,Shopping,13112
+19-03-2024,Groceries,Entertainment,5510
+01-03-2024,Zomato Order,Utilities,17949
+25-04-2024,Zomato Order,Shopping,8114
+14-02-2024,Petrol,Transport,6225
+26-02-2024,Gym Membership,Shopping,14059
+13-02-2024,Hospital Visit,Food,19875
+10-01-2024,Amazon Purchase,Other,28228
+06-02-2024,Amazon Purchase,Health,24175
+30-04-2024,Gym Membership,Entertainment,15712
+09-01-2024,Zomato Order,Food,25392
+01-02-2024,Bus Ticket,Other,24382
+14-01-2024,Gym Membership,Health,2426
+29-02-2024,Movie Ticket,Other,10792
+29-04-2024,Groceries,Food,3131
+09-02-2024,Electricity Bill,Shopping,13946
+17-04-2024,Salary Credit,Utilities,14087
+28-04-2024,Amazon Purchase,Utilities,28457
+02-01-2024,Hospital Visit,Food,25736
+28-02-2024,Movie Ticket,Other,1728
+28-04-2024,Petrol,Shopping,8851
+26-02-2024,Gym Membership,Income,42190
+02-03-2024,Zomato Order,Transport,17054
+04-01-2024,Electricity Bill,Shopping,24437
+25-04-2024,Movie Ticket,Utilities,6486
+13-03-2024,Bus Ticket,Health,4172
+27-02-2024,Amazon Purchase,Transport,24473
+20-03-2024,Hospital Visit,Entertainment,22336
+18-01-2024,Electricity Bill,Shopping,24708
+27-02-2024,Amazon Purchase,Food,8150
+21-04-2024,Gym Membership,Food,18945
+14-03-2024,Zomato Order,Shopping,23501
+17-02-2024,Amazon Purchase,Entertainment,9679
+09-04-2024,Zomato Order,Entertainment,7373
+08-02-2024,Groceries,Other,19657
+04-04-2024,Electricity Bill,Other,29637
+15-03-2024,Amazon Purchase,Health,13595
+14-04-2024,Gym Membership,Shopping,27266
+25-02-2024,Groceries,Shopping,18404
+03-01-2024,Gym Membership,Income,46755
+21-03-2024,Groceries,Income,26731
+21-01-2024,Groceries,Transport,8021
+20-02-2024,Bus Ticket,Utilities,8134
+06-02-2024,Zomato Order,Health,11382
+04-01-2024,Amazon Purchase,Income,45818
+05-04-2024,Petrol,Entertainment,25179
+02-04-2024,Movie Ticket,Income,18269
+09-01-2024,Zomato Order,Health,5775
+15-01-2024,Petrol,Health,21162
+20-03-2024,Hospital Visit,Food,22006
+21-02-2024,Petrol,Entertainment,10609
+08-02-2024,Movie Ticket,Income,17323
+02-04-2024,Zomato Order,Food,29242
+27-02-2024,Groceries,Utilities,28645
+09-04-2024,Salary Credit,Transport,15900
+17-03-2024,Movie Ticket,Entertainment,18269
+20-01-2024,Gym Membership,Entertainment,159
+13-01-2024,Petrol,Transport,5988
+20-03-2024,Movie Ticket,Entertainment,22137
+26-04-2024,Zomato Order,Other,22665
+16-04-2024,Movie Ticket,Shopping,19111
+02-02-2024,Electricity Bill,Transport,17722
+26-04-2024,Bus Ticket,Income,23373
+28-02-2024,Groceries,Entertainment,3788
+20-04-2024,Gym Membership,Shopping,3527
+01-03-2024,Movie Ticket,Other,10820
+23-02-2024,Salary Credit,Utilities,15335
+11-04-2024,Bus Ticket,Entertainment,8619
+18-04-2024,Bus Ticket,Shopping,13425
+08-01-2024,Hospital Visit,Other,7736
+25-03-2024,Petrol,Income,24417
+15-04-2024,Amazon Purchase,Transport,13592
+13-01-2024,Petrol,Income,28677
+04-03-2024,Salary Credit,Income,27693
+15-01-2024,Gym Membership,Other,14260
+03-04-2024,Electricity Bill,Income,21102
+08-04-2024,Petrol,Other,20122
+12-04-2024,Petrol,Food,27496
+08-04-2024,Groceries,Health,12991
+10-02-2024,Movie Ticket,Transport,23635
+22-03-2024,Hospital Visit,Entertainment,18641
+10-01-2024,Zomato Order,Transport,11196
+08-04-2024,Movie Ticket,Health,15926
+02-03-2024,Bus Ticket,Transport,20390
+18-01-2024,Bus Ticket,Entertainment,14291
+01-02-2024,Movie Ticket,Income,16372
+27-04-2024,Hospital Visit,Entertainment,7370
+19-04-2024,Hospital Visit,Income,35170
+21-03-2024,Bus Ticket,Shopping,19813
+10-01-2024,Movie Ticket,Shopping,17545
+27-02-2024,Groceries,Health,23834
+06-02-2024,Zomato Order,Utilities,10734
+07-02-2024,Petrol,Transport,6766
+20-03-2024,Gym Membership,Income,12741
+18-03-2024,Amazon Purchase,Other,2820
+18-01-2024,Petrol,Transport,27530
+28-04-2024,Gym Membership,Utilities,11236
+01-04-2024,Amazon Purchase,Shopping,1842
+22-03-2024,Hospital Visit,Health,25759
+17-01-2024,Movie Ticket,Shopping,5937
+13-01-2024,Gym Membership,Shopping,13958
+17-04-2024,Petrol,Other,28379
+29-01-2024,Electricity Bill,Food,2798
+12-03-2024,Petrol,Utilities,2743
+21-02-2024,Gym Membership,Other,12405
+03-04-2024,Amazon Purchase,Health,5664
+05-03-2024,Hospital Visit,Food,18465
+12-02-2024,Petrol,Shopping,6806
+08-01-2024,Zomato Order,Transport,18716
+13-03-2024,Groceries,Other,21845
+25-02-2024,Electricity Bill,Transport,15158
+25-01-2024,Petrol,Health,28998
+12-04-2024,Bus Ticket,Entertainment,22789
+15-03-2024,Movie Ticket,Health,21033
+06-03-2024,Bus Ticket,Income,28982
+20-03-2024,Groceries,Health,20602
+03-01-2024,Electricity Bill,Transport,13147
+11-03-2024,Hospital Visit,Health,5573
+07-03-2024,Petrol,Shopping,2701
+14-03-2024,Groceries,Health,21186
+24-04-2024,Salary Credit,Shopping,23871
+29-03-2024,Hospital Visit,Entertainment,22924
+24-01-2024,Movie Ticket,Food,29647
+25-03-2024,Salary Credit,Health,25698
+29-02-2024,Movie Ticket,Income,30445
+24-04-2024,Petrol,Utilities,14027
+15-03-2024,Bus Ticket,Income,29792
+19-03-2024,Salary Credit,Food,19612
+13-03-2024,Gym Membership,Food,13136
+07-04-2024,Movie Ticket,Transport,14357
+14-01-2024,Bus Ticket,Shopping,18730
+03-01-2024,Petrol,Health,22028
+07-01-2024,Gym Membership,Entertainment,22987
+30-03-2024,Movie Ticket,Other,29177
+14-02-2024,Petrol,Utilities,10969
+13-02-2024,Hospital Visit,Food,28515
+21-01-2024,Zomato Order,Shopping,1389
+01-03-2024,Amazon Purchase,Entertainment,18046
+15-02-2024,Hospital Visit,Utilities,23961
+11-02-2024,Zomato Order,Food,29059
+13-03-2024,Groceries,Health,16035
+15-04-2024,Petrol,Health,18474
+25-04-2024,Gym Membership,Shopping,18384
+10-03-2024,Movie Ticket,Entertainment,18540
+13-02-2024,Zomato Order,Food,22506
+22-02-2024,Salary Credit,Utilities,7535
+04-04-2024,Zomato Order,Food,9717
+20-02-2024,Movie Ticket,Shopping,14486
+23-02-2024,Petrol,Transport,2903
+10-02-2024,Hospital Visit,Utilities,21181
+05-04-2024,Petrol,Entertainment,7122
+15-03-2024,Groceries,Food,19918
+21-02-2024,Electricity Bill,Transport,28642
+22-03-2024,Movie Ticket,Transport,6674
+29-03-2024,Gym Membership,Health,21705
+05-04-2024,Gym Membership,Food,11715
+17-01-2024,Salary Credit,Income,18124
+18-04-2024,Gym Membership,Transport,18406
+06-02-2024,Amazon Purchase,Food,9452
+31-01-2024,Petrol,Shopping,3559
+22-03-2024,Petrol,Other,9295

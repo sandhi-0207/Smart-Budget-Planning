@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Budget Analysis</title>
+
+    <style>
+        body { 
+            font-family: Arial, sans-serif;
+            background: #eef1f5; 
+            margin: 20px;
+        }
+
+        .card-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            width: 260px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .chart-img {
+            width: 480px;
+            background: white;
+            padding: 12px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-top: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background: #007bff;
+            color: white;
+        }
+
+        .download-btn {
+            padding: 12px 25px;
+            background: #28a745;
+            color: white;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<h1>Budget Analysis Result</h1>
+
+<div class="card-container">
+    <div class="card">
+        <h3>Total Income</h3>
+        <p>₹{{ income }}</p>
+    </div>
+
+    <div class="card">
+        <h3>Total Expenses</h3>
+        <p>₹{{ expenses }}</p>
+    </div>
+
+    <div class="card">
+        <h3>Balance</h3>
+        <p>₹{{ balance }}</p>
+    </div>
+</div>
+
+{% if pie_chart %}
+<h2>Spending by Category</h2>
+<img src="{{ url_for('static', filename='charts/' + pie_chart) }}" class="chart-img">
+{% endif %}
+
+{% if bar_chart %}
+<h2>Monthly Spending</h2>
+<img src="{{ url_for('static', filename='charts/' + bar_chart) }}" class="chart-img">
+{% endif %}
+
+<h2>All Transactions</h2>
+
+<table>
+    <tr>
+        <th>Date</th>
+        <th>Description</th>
+        <th>Category</th>
+        <th>Amount</th>
+    </tr>
+
+    {% for row in table %}
+    <tr>
+        <td>{{ row.Date }}</td>
+        <td>{{ row.Description }}</td>
+        <td>{{ row.Category }}</td>
+        <td>{{ row.Amount }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<center>
+<a href="/download_report">
+    <button class="download-btn">Download Full PDF Report</button>
+</a>
+</center>
+
+</body>
+</html>
